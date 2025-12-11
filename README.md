@@ -2,6 +2,7 @@
 A collection of useful books for the study of topology (biology) in biology (topology)
 Ecco la scaletta operativa. Ho diviso il piano di studio in 3 Fasi Logiche che ti porteranno dal livello base alla costruzione della tua teoria.Ho selezionato i capitoli essenziali per evitare che tu debba leggere 2000 pagine inutilmente.
 
+
 **FASE 1: Il Motore (Dinamica e Pattern)**
 
 Obiettivo: Capire come nasce un pattern e cos'è il caos prima di metterlo in uno spazio topologico.
@@ -27,22 +28,33 @@ Obiettivo: Capire come nasce un pattern e cos'è il caos prima di metterlo in un
   
   **Cap. 3:** Spatial Pattern Formation: (Guarda gli esempi pratici e le forme d'onda).
 
+
 **FASE 2: Il Telaio (La Matematica di Nakahara)**
+
   Obiettivo: Acquisire il linguaggio formale per descrivere lo "Spazio Cellulare" multidimensionale.
+  
   **Testo 3: Mikio Nakahara - "Geometry, Topology and Physics"**
+
   Attenzione: Questo libro è denso. Segui rigorosamente questa selezione.
+  
   **Cap. 2:** Maps and Vector Spaces: (Solo se ti mancano le basi di algebra lineare, altrimenti salta).
+ 
   **Cap. 4:** Homotopy Groups:
       4.1: Fundamental Groups ($\pi_1$). (STUDIO PROFONDO). Qui capisci i loop, i cicli e le condizioni al contorno periodiche.
       4.2: Higher Homotopy Groups. (Leggi solo per capire i difetti su una sfera $\pi_2$).
+  
   **Cap. 5:** Manifolds:
       5.1 - 5.3: Manifolds, Vectors, Tensors. (Fondamentale per definire la cellula come spazio curvo).
       5.4: Differential Forms. (Ti serve per scrivere equazioni indipendenti dalle coordinate).
+  
   **Cap. 9:** Fiber Bundles:
       9.1 - 9.2: Intuizione sui fibrati. (Questo è il modello matematico dell'idea "Spazio fisico + Dimensione Caos").
+ 
   **Cap. 10:** Connections on Fiber Bundles:10.1: Connections. (Come si "trasporta" l'informazione da un punto all'altro della cellula. È la base matematica dell'olografia).
 
+
 **FASE 3: L'Applicazione ("Mesozoica" e Molecolare)**
+  
   Obiettivo: Unire i pezzi per la biologia.
   **Testo 4: P.G. de Gennes - "The Physics of Liquid Crystals"** (o review equivalenti)Non serve tutto il libro, cerca review online sui "Active Nematics" (Materia Attiva).
   Topic da cercare: Parametro d'ordine Nematico, Difetti topologici ($+1/2, -1/2$).
