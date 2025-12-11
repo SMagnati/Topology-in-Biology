@@ -3,21 +3,28 @@ A collection of useful books for the study of topology (biology) in biology (top
 Ecco la scaletta operativa. Ho diviso il piano di studio in 3 Fasi Logiche che ti porteranno dal livello base alla costruzione della tua teoria.Ho selezionato i capitoli essenziali per evitare che tu debba leggere 2000 pagine inutilmente.
 
 **FASE 1: Il Motore (Dinamica e Pattern)**
+
 Obiettivo: Capire come nasce un pattern e cos'è il caos prima di metterlo in uno spazio topologico.
   
   **Testo 1: Steven Strogatz - "Nonlinear Dynamics and Chaos"**
   È il testo più chiaro al mondo. Leggilo per avere l'intuizione fisica.
   
   **Cap. 2:** Flows on the Line: (Concetti base: punti fissi, stabilità).
+  
   **Cap. 3:** Bifurcations: (Cruciale. Devi capire la Saddle-Node e la Pitchfork, perché la formazione di un pattern è una rottura di simmetria, cioè una biforcazione).
+  
   **Cap. 6:** Phase Plane: (Per capire le traiettorie 2D).
+  
   **Cap. 9:** Lorenz Equations: (Cruciale per la tua idea sul caos. Qui capisci l'attrattore strano e il caos deterministico).
+  
   **Cap. 11:** Fractals: (Solo lettura veloce, utile per capire la "struttura" del caos).
   
   **Testo 2: J.D. Murray - "Mathematical Biology II: Spatial Models"**
   
   La Bibbia dei pattern biologici. Qui impari l'equazione di Turing.
+  
   **Cap. 2:** Reaction Diffusion Equations: (Studia i paragrafi sulla Turing Instability. Devi saper ricavare le condizioni per cui la diffusione destabilizza lo stato omogeneo).
+  
   **Cap. 3:** Spatial Pattern Formation: (Guarda gli esempi pratici e le forme d'onda).
 
 **FASE 2: Il Telaio (La Matematica di Nakahara)**
